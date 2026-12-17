@@ -120,7 +120,6 @@ modules:
     airbase_occupation_radius: 2000  # metres a captured or neutral field probes for ground units
     airbase_logistics_tick: 30       # seconds between two evaluations of every airfield
   CSAR: true
-  AIEN: true
   SKYNET:                    # extended: SKYNET -> { enabled: true, include_red_in_radio: false, dynamic_spawn: false, ... }
   # TUM requires BLUFOR/REDFOR territory trigger zones (each owning an airbase) placed
   # in the Mission Editor, or it aborts at start-up. Uncomment once the zones exist:
