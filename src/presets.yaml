@@ -178,19 +178,19 @@ channels_collection:
       freqs:
         uhf: 286.0
     Texaco-1:
-      title: Texaco 1/BS/50Y
+      title: Texaco 1 / perche / 50Y
       freqs:
         uhf: 290.0
     Arco-1:
-      title: Arco 1/BM/51Y
+      title: Arco 1 / panier / 51Y
       freqs:
         uhf: 291.0
     Texaco-2:
-      title: Texaco 2/BS/52Y
+      title: Texaco 2 / perche / 52Y
       freqs:
         uhf: 292.0
     Arco-2:
-      title: Arco 2/BM/53Y
+      title: Arco 2 / panier / 53Y
       freqs:
         uhf: 293.0
     Shell-1:
