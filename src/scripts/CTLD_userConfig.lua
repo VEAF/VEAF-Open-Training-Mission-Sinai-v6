@@ -8,7 +8,7 @@ ctld.configUser = [[
 # Sections mm_facing / advanced are for readability; the generator merges them.
 # configVersion: the schema/catalogue version this document is authored against. A
 # configUser carries it too, so the tool can detect a version gap on a CTLD upgrade.
-configVersion: "2.5.0"
+configVersion: "2.8.0"
 mm_facing:
   AASystemCrateStacking: false
   AASystemLimitBLUE: 20
@@ -412,6 +412,7 @@ mm_facing:
     BRDM-2: 7000
     M1045 HMMWV TOW: 5000
     M1043 HMMWV Armament: 2500
+  hiddenCrateSections: []
   loadCrateFromMenu: true
   loadCrateSearchRadius: 50
   loadableGroups:
@@ -493,6 +494,7 @@ mm_facing:
   slingCutDestroyHeight: 40
   slingLoad: false
   spawnedUnitsPlayerCanDrive: true
+  troopSkill: Excellent
   unpackSearchRadius: 300
   spawnableCrates:
     Combat Vehicles:
